@@ -1,0 +1,11 @@
+/node_modules/
+/public/
+/.vercel/
+/.env*
+*.log
+/downloads/*
+!/downloads/impuls-range_6.2.0_amd64.deb
+!/downloads/impuls-range_6.2.0_android.apk
+!/downloads/impuls-range_6.2.0_ios_arm64_unsigned.ipa
+!/downloads/impuls-range_6.2.0_windows_x64.exe
+!/downloads/SHA256SUMS.txt

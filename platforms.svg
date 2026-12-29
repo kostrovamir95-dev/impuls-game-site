@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<symbol id="down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 2 2 2h12q2 0 2-2v-3"/></symbol>
+<symbol id="exe" viewBox="0 0 24 24"><path fill="currentColor" d="M2 4.9 10.2 3.8v7.3H2Zm9.5-1.3L22 2v9.1H11.5ZM2 12.5h8.2v7.7L2 19Zm9.5 0H22V22l-10.5-1.6z"/></symbol>
+<symbol id="ipa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.4 12.6c0-2.1 1.2-3.5 2.7-4.3-1-1.4-2.6-2.2-4.3-2.2-1.9-.1-3.1 1-4 1-1 0-2.3-1-3.9-.9-2.6 0-5.4 2.1-5.4 6.1 0 2.6.9 5.4 2.1 7.2 1 1.5 2 3.1 3.6 3.1 1.4 0 2-1 3.9-1 1.8 0 2.4 1 3.9 1 1.5 0 2.6-1.6 3.5-3.1.7-1.1 1-2 1.2-2.7-1.8-.8-3.3-2.3-3.3-4.2ZM15.1 4.3c.9-1 1.4-2.2 1.4-3.6-1.2.1-2.5.8-3.3 1.7-.7.8-1.4 2.1-1.2 3.5 1.2 0 2.3-.6 3.1-1.6Z"/></symbol>
+<symbol id="deb" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.7" fill="none" stroke-linejoin="round"><rect x="1.8" y="3.5" width="20.4" height="17" rx="3"/><path d="m6.5 9 3 3-3 3m5.5.5h5" stroke-linecap="round"/></g></symbol>
+<symbol id="apk" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="1.65" d="m5 4 3 5m11-5-3 5"/><path fill="currentColor" fill-rule="evenodd" d="M1 18a11 11 0 0 1 22 0ZM7.2 14.5a1.2 1.2 0 1 0-.01-2.4 1.2 1.2 0 0 0 0 2.4Zm9.6 0a1.2 1.2 0 1 0-.01-2.4 1.2 1.2 0 0 0 0 2.4Z"/></symbol>
+</svg>

@@ -1,0 +1,7 @@
+.git
+public
+node_modules
+tests
+README.md
+*.zip
+downloads/impuls-range_6.0.0_*

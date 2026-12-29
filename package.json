@@ -1,0 +1,17 @@
+{
+  "name": "impuls-game-site",
+  "version": "6.2.0",
+  "private": true,
+  "description": "Сайт загрузки игры Импульс — Линия шторма",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "release:import": "node scripts/import-release.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
